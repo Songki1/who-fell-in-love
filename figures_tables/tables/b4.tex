@@ -1,0 +1,22 @@
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Model & Other object & T1 & T2 & T3 & Speech & Thought & Unexp. & Moved \\
+\midrule
+GPT-2 small & stayed in place & 1.52 & 1.57 & 1.96 & 1.86 & 2.40 & $-$0.05$^{?}$ & 0.35 \\
+ & by the wall & 1.29 & 1.41 & 1.87 & 1.59 & 2.03 & $-$0.12$^{\downarrow}$ & 0.35 \\
+\addlinespace[3pt]
+GPT-2 medium & stayed in place & 1.60 & 1.39 & 1.80 & 1.41 & 2.55 & 0.21 & 0.87 \\
+ & by the wall & 1.76 & 1.46 & 1.94 & 1.61 & 2.72 & 0.30 & 1.08 \\
+\addlinespace[3pt]
+GPT-2 large & stayed in place & 1.19 & 1.24 & 1.57 & 1.34 & 1.77 & $-$0.06$^{?}$ & 0.43 \\
+ & by the wall & 1.13 & 1.19 & 1.46 & 1.25 & 1.64 & $-$0.06$^{?}$ & 0.49 \\
+\addlinespace[3pt]
+Pythia-410M & stayed in place & 1.50 & 1.63 & 2.04 & 1.76 & 2.45 & $-$0.13$^{\downarrow}$ & 0.06$^{?}$ \\
+ & by the wall & 1.60 & 1.78 & 2.24 & 1.91 & 2.51 & $-$0.18$^{\downarrow}$ & 0.15 \\
+\addlinespace[3pt]
+OPT-2.7B & stayed in place & 2.15 & 2.06 & 2.85 & 2.46 & 2.54 & 0.10$^{?}$ & 0.39 \\
+ & by the wall & 1.71 & 2.16 & 3.12 & 1.90 & 2.19 & $-$0.45$^{\downarrow}$ & $-$0.15$^{?}$ \\
+\bottomrule
+\end{tabular}

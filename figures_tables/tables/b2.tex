@@ -1,0 +1,44 @@
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lllrrrrr}
+\toprule
+Other object & Action & Actor & \multicolumn{1}{c}{GPT-2 S} & \multicolumn{1}{c}{GPT-2 M} & \multicolumn{1}{c}{GPT-2 L} & \multicolumn{1}{c}{Pythia} & \multicolumn{1}{c}{OPT} \\
+\midrule
+moved a little & speech & first & 1.62 & 1.21 & 1.03 & 2.23 & 1.81 \\
+ &  & second & 1.05 & $-$0.16$^{?}$ & 0.91 & 0.82 & 1.69 \\
+ & thought & first & 1.89 & 1.46 & 0.99 & 2.50 & 1.73 \\
+ &  & second & 2.14 & 1.37 & 1.75 & 1.78 & 1.85 \\
+ & physical action & first & 0.18 & 0.70 & 0.60 & 0.64 & 1.11 \\
+ &  & second & $-$0.38$^{\downarrow}$ & $-$1.08$^{\downarrow}$ & $-$0.46$^{\downarrow}$ & $-$0.35$^{\downarrow}$ & 0.65 \\
+ & unexpected event & first & $-$0.13$^{\downarrow}$ & $-$0.14$^{?}$ & $-$0.17$^{\downarrow}$ & 0.09$^{?}$ & $-$0.23$^{\downarrow}$ \\
+ &  & second & $-$0.73$^{\downarrow}$ & $-$1.35$^{\downarrow}$ & $-$0.90$^{\downarrow}$ & $-$0.57$^{\downarrow}$ & $-$0.59$^{\downarrow}$ \\
+ & minor motion & first & $-$0.04$^{?}$ & 0.51 & 0.14 & 0.32 & $-$0.08$^{?}$ \\
+ &  & second & $-$0.67$^{\downarrow}$ & $-$1.24$^{\downarrow}$ & $-$0.88$^{\downarrow}$ & $-$0.60$^{\downarrow}$ & $-$0.82$^{\downarrow}$ \\
+\addlinespace[3pt]
+stayed in place & speech & first & 1.97 & 1.52 & 1.56 & 2.31 & 2.45 \\
+ &  & second & 1.81 & 1.31 & 1.14 & 1.17 & 2.40 \\
+ & thought & first & 2.15 & 2.07 & 1.55 & 2.56 & 2.50 \\
+ &  & second & 2.55 & 2.92 & 1.93 & 2.26 & 2.54 \\
+ & physical action & first & 0.51 & 1.24 & 0.91 & 0.68 & 1.60 \\
+ &  & second & 0.06$^{?}$ & 0.41 & $-$0.09$^{?}$ & $-$0.21$^{?}$ & 1.18 \\
+ & unexpected event & first & 0.14 & 0.48 & 0.26 & 0.15$^{?}$ & 0.26 \\
+ &  & second & $-$0.25$^{\downarrow}$ & $-$0.06$^{?}$ & $-$0.38$^{\downarrow}$ & $-$0.42$^{\downarrow}$ & $-$0.09$^{?}$ \\
+ & minor motion & first & 0.31 & 0.89 & 0.45 & 0.27 & 0.19 \\
+ &  & second & $-$0.19$^{\downarrow}$ & 0.01$^{?}$ & $-$0.25$^{\downarrow}$ & $-$0.45$^{\downarrow}$ & $-$0.28$^{\downarrow}$ \\
+ & moved a little & first & 0.68 & 1.45 & 0.89 & 0.41 & 0.58 \\
+ &  & second & 0.02$^{?}$ & 0.27 & $-$0.05$^{?}$ & $-$0.31$^{\downarrow}$ & 0.22 \\
+\addlinespace[3pt]
+by the wall & speech & first & 2.11 & 1.94 & 1.91 & 2.92 & 2.40 \\
+ &  & second & 1.14 & 1.31 & 0.68 & 0.91 & 1.47 \\
+ & thought & first & 2.44 & 2.63 & 1.90 & 3.28 & 2.54 \\
+ &  & second & 1.57 & 2.73 & 1.35 & 1.68 & 1.87 \\
+ & physical action & first & 0.52 & 1.59 & 1.17 & 1.05 & 1.43 \\
+ &  & second & $-$0.05$^{?}$ & 0.29 & $-$0.19$^{?}$ & $-$0.37$^{\downarrow}$ & 0.58 \\
+ & unexpected event & first & 0.15 & 0.74 & 0.36 & 0.33 & 0.07$^{?}$ \\
+ &  & second & $-$0.38$^{\downarrow}$ & $-$0.13$^{?}$ & $-$0.45$^{\downarrow}$ & $-$0.63$^{\downarrow}$ & $-$0.86$^{\downarrow}$ \\
+ & minor motion & first & 0.26 & 1.10 & 0.51 & 0.50 & $-$0.20$^{?}$ \\
+ &  & second & $-$0.29$^{\downarrow}$ & 0.04$^{?}$ & $-$0.25$^{\downarrow}$ & $-$0.58$^{\downarrow}$ & $-$1.01$^{\downarrow}$ \\
+ & moved a little & first & 0.71 & 1.75 & 0.88 & 0.65 & 0.29$^{?}$ \\
+ &  & second & 0.01$^{?}$ & 0.45 & 0.11$^{?}$ & $-$0.33$^{\downarrow}$ & $-$0.42$^{\downarrow}$ \\
+\bottomrule
+\end{tabular}

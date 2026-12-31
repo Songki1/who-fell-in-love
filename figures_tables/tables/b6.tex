@@ -1,0 +1,30 @@
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lllrrrrr}
+\toprule
+Action & Final words & Actor & \multicolumn{1}{c}{GPT-2 S} & \multicolumn{1}{c}{GPT-2 M} & \multicolumn{1}{c}{GPT-2 L} & \multicolumn{1}{c}{Pythia} & \multicolumn{1}{c}{OPT} \\
+\midrule
+love song & \emph{in love} & adjacent & 0.88 & 0.90 & 0.63 & 0.87 & 1.32 \\
+ &  & separated & $-$0.11$^{\downarrow}$ & 0.21 & $-$0.31$^{\downarrow}$ & $-$0.13$^{\downarrow}$ & $-$0.40$^{\downarrow}$ \\
+\addlinespace[3pt]
+plain song & \emph{in love} & adjacent & 0.86 & 0.77 & 0.64 & 0.51 & 1.77 \\
+ &  & separated & $-$0.06$^{\downarrow}$ & 0.33 & 0.26 & $-$0.12$^{\downarrow}$ & $-$0.18$^{?}$ \\
+\addlinespace[3pt]
+speech & emotion & adjacent & 1.76 & 1.06 & 1.29 & 1.28 & 2.27 \\
+ &  & separated & $-$0.46$^{\downarrow}$ & 0.55 & 0.30 & 0.13$^{?}$ & 0.75 \\
+\addlinespace[3pt]
+thought & emotion & adjacent & 2.18 & 1.86 & 1.66 & 2.25 & 2.47 \\
+ &  & separated & $-$0.86$^{\downarrow}$ & 0.75 & 0.55 & 0.83 & 0.37 \\
+\addlinespace[3pt]
+physical action & emotion & adjacent & 0.21 & 0.51 & 0.48 & 0.03$^{?}$ & 1.37 \\
+ &  & separated & 0.13 & 0.50 & 0.25 & 0.08$^{?}$ & 1.13 \\
+\addlinespace[3pt]
+unexpected event & emotion & adjacent & $-$0.12$^{\downarrow}$ & 0.00$^{?}$ & $-$0.16$^{\downarrow}$ & $-$0.28$^{\downarrow}$ & 0.21 \\
+ &  & separated & 0.22 & 0.09 & $-$0.13$^{\downarrow}$ & 0.10 & 0.21 \\
+\addlinespace[3pt]
+human-like actions & emotion & adjacent & 1.38 & 1.14 & 1.14 & 1.19 & 2.04 \\
+ &  & separated & $-$0.39$^{\downarrow}$ & 0.60 & 0.37 & 0.35 & 0.75 \\
+ & appearance & adjacent & $-$0.43$^{\downarrow}$ & $-$0.46$^{\downarrow}$ & $-$0.56$^{\downarrow}$ & $-$0.47$^{\downarrow}$ & $-$0.79$^{\downarrow}$ \\
+ &  & separated & 0.11 & $-$0.26$^{\downarrow}$ & $-$0.48$^{\downarrow}$ & $-$0.22$^{\downarrow}$ & $-$0.39$^{\downarrow}$ \\
+\bottomrule
+\end{tabular}

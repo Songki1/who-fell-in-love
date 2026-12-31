@@ -1,0 +1,31 @@
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llrrrrr}
+\toprule
+Comparison & Other object & \multicolumn{1}{c}{GPT-2 S} & \multicolumn{1}{c}{GPT-2 M} & \multicolumn{1}{c}{GPT-2 L} & \multicolumn{1}{c}{Pythia} & \multicolumn{1}{c}{OPT} \\
+\midrule
+order: phys.\ $-$ thought & moved a little & 0.82$^{\dagger}$ & 1.68$^{\dagger}$ & 1.83$^{\dagger}$ & 0.27 & 0.59 \\
+ & stayed in place & 0.85$^{\dagger}$ & 1.69$^{\dagger}$ & 1.37$^{\dagger}$ & 0.59$^{\dagger}$ & 0.47 \\
+ & by the wall & $-$0.29$^{?}$ & 1.40$^{\dagger}$ & 0.82$^{\dagger}$ & $-$0.18$^{?}$ & 0.19$^{?}$ \\
+\addlinespace[3pt]
+order: phys.\ $-$ speech & moved a little & $-$0.01$^{?}$ & 0.41 & 0.94$^{\dagger}$ & $-$0.42$^{\downarrow}$ & 0.34 \\
+ & stayed in place & 0.29$^{\dagger}$ & 0.63$^{\dagger}$ & 0.58$^{\dagger}$ & $-$0.26$^{\downarrow}$ & 0.37 \\
+ & by the wall & $-$0.40$^{\downarrow}$$^{\dagger}$ & 0.67$^{\dagger}$ & 0.13$^{?}$ & $-$0.59$^{\downarrow}$$^{\dagger}$ & $-$0.08$^{?}$ \\
+\addlinespace[3pt]
+order: speech $-$ thought & moved a little & 0.82$^{\dagger}$ & 1.28$^{\dagger}$ & 0.89$^{\dagger}$ & 0.69$^{\dagger}$ & 0.24 \\
+ & stayed in place & 0.56$^{\dagger}$ & 1.06$^{\dagger}$ & 0.80$^{\dagger}$ & 0.85$^{\dagger}$ & 0.10$^{?}$ \\
+ & by the wall & 0.10$^{?}$ & 0.73$^{\dagger}$ & 0.68$^{\dagger}$ & 0.41$^{\dagger}$ & 0.27 \\
+\addlinespace[3pt]
+mean: thought $-$ phys. & moved a little & 2.11$^{\dagger}$ & 1.60$^{\dagger}$ & 1.30$^{\dagger}$ & 1.99$^{\dagger}$ & 0.91$^{\dagger}$ \\
+ & stayed in place & 2.06$^{\dagger}$ & 1.67$^{\dagger}$ & 1.33$^{\dagger}$ & 2.17$^{\dagger}$ & 1.13$^{\dagger}$ \\
+ & by the wall & 1.77$^{\dagger}$ & 1.74$^{\dagger}$ & 1.14$^{\dagger}$ & 2.14$^{\dagger}$ & 1.20$^{\dagger}$ \\
+\addlinespace[3pt]
+mean: speech $-$ phys. & moved a little & 1.44$^{\dagger}$ & 0.71$^{\dagger}$ & 0.90$^{\dagger}$ & 1.38$^{\dagger}$ & 0.87$^{\dagger}$ \\
+ & stayed in place & 1.60$^{\dagger}$ & 0.59$^{\dagger}$ & 0.94$^{\dagger}$ & 1.50$^{\dagger}$ & 1.04$^{\dagger}$ \\
+ & by the wall & 1.39$^{\dagger}$ & 0.69$^{\dagger}$ & 0.81$^{\dagger}$ & 1.58$^{\dagger}$ & 0.93$^{\dagger}$ \\
+\addlinespace[3pt]
+mean: thought $-$ speech & moved a little & 0.67 & 0.89$^{\dagger}$ & 0.40$^{\dagger}$ & 0.61$^{\dagger}$ & 0.04$^{?}$ \\
+ & stayed in place & 0.46$^{?}$ & 1.08$^{\dagger}$ & 0.39 & 0.67$^{\dagger}$ & 0.09$^{?}$ \\
+ & by the wall & 0.38$^{?}$ & 1.05$^{\dagger}$ & 0.33 & 0.56$^{\dagger}$ & 0.27$^{?}$ \\
+\bottomrule
+\end{tabular}
