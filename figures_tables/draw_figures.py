@@ -133,11 +133,11 @@ def finish(fig, handles, labels, xlabel, name, top, **k):
 
 
 # ---------- Figure 3: Experiment 1 by order ----------
-fig, axs = panels(1.75, (-1.6, 4.0), 2, ["love song", "plain song"])
+fig, axs = panels(1.85, (-1.6, 4.0), 2, ["love song", "plain song"])
 for ax, m in zip(axs, MODELS):
     for y, k in ((1, "사랑노래"), (0, "그냥노래")):
         point(ax, main.loc[(m, "실험1", k + " (먼저)")], y + 0.18, BLUE, "o", True); point(ax, main.loc[(m, "실험1", k + " (나중)")], y - 0.18, ORANGE, "s", True)
-finish(fig, [(BLUE, "o", 1.5), (ORANGE, "s", 1.5)], ["object that sang comes first", "object that sang comes second"], "Congruence effect (bits)", "fig3_exp1_order.pdf", 0.89)
+finish(fig, [(BLUE, "o", 1.5), (ORANGE, "s", 1.5)], ["object that sang comes first", "object that sang comes second"], "Congruence effect (bits)", "fig3_exp1_order.pdf", 0.842)
 
 # ---------- Figure 4: surprisal of "in love", plain song ----------
 fig, ax = plt.subplots(figsize=(W, 2.3)); tidy(ax)
@@ -149,27 +149,27 @@ ax.set_yticks([4, 3, 2, 1, 0], MODELS.values()); ax.set_ylim(-0.4, 4.7)
 finish(fig, [(BLUE, "o", 0), (ORANGE, "s", 0), (GRAY, "D", 0)], ["object that sang", "object that did not sing", "story in which nobody sang"], "Surprisal of in love (bits); further left = more expected", "fig4_exp1_surprisal.pdf", 0.92)
 
 # ---------- Figure 5: Experiment 2 by action ----------
-fig, axs = panels(2.9, (-3.0, 5.0), 5, ACTIONS.values())
+fig, axs = panels(3.0, (-3.0, 5.0), 5, ACTIONS.values())
 for ax, m in zip(axs, MODELS):
     ax.axhline(1.5, color=LINE, lw=0.8)
     for i, k in enumerate(ACTIONS): point(ax, main.loc[(m, "본실험", f"{k}: 심리")], 4 - i + 0.17, BLUE, "o", True); point(ax, main.loc[(m, "본실험", f"{k}: 물리")], 4 - i - 0.2, ORANGE, "s")
-finish(fig, [(BLUE, "o", 1.5), (ORANGE, "s", 1.5)], ["emotion words (e.g., scared)", "appearance words (e.g., square)"], "Congruence effect (bits)", "fig5_exp2_actions.pdf", 0.935)
+finish(fig, [(BLUE, "o", 1.5), (ORANGE, "s", 1.5)], ["emotion words (e.g., scared)", "appearance words (e.g., square)"], "Congruence effect (bits)", "fig5_exp2_actions.pdf", 0.904)
 
 # ---------- Figure 6: follow-up experiment ----------
 six = {**ACTIONS, "조금": "moved a little"}
 phrases = {"본실험": ("moved a little (Exp. 2)", BLUE, "o", 0.24), "그대로": ("stayed in place", ORANGE, "s", 0), "벽": ("lay/stood by the wall", GREEN, "D", -0.24)}
-fig, axs = panels(3.2, (-1.5, 3.4), 6, six.values())
+fig, axs = panels(3.3, (-1.5, 3.4), 6, six.values())
 for ax, m in zip(axs, MODELS):
     for y in (0.5, 1.5, 2.5, 3.5, 4.5): ax.axhline(y, color=LINE, lw=0.5)
     for i, a in enumerate(six):
         for s, (_, c, k, dy) in phrases.items():
             if (m, s, f"{a}: 심리") in main.index: point(ax, main.loc[(m, s, f"{a}: 심리")], 5 - i + dy, c, k)
-finish(fig, [(c, k, 1.5) for _, c, k, _ in phrases.values()], [p[0] for p in phrases.values()], "Congruence effect for emotion words (bits)", "fig6_followup.pdf", 0.9, title="What the other object did", title_fontsize=7.2)
+finish(fig, [(c, k, 1.5) for _, c, k, _ in phrases.values()], [p[0] for p in phrases.values()], "Congruence effect for emotion words (bits)", "fig6_followup.pdf", 0.873, title="What the other object did", title_fontsize=7.2)
 
 # ---------- Figure 7: Experiment 3 ----------
 rows = {"사랑노래": "love song", "그냥노래": "plain song", "사람 심리": "human-like\nactions"}
-fig, axs = panels(2.15, (-3.3, 4.6), 3, rows.values())
+fig, axs = panels(2.25, (-3.3, 4.6), 3, rows.values())
 for ax, m in zip(axs, MODELS):
     for y, k in zip((2, 1, 0), rows):
         point(ax, exp3.loc[(m, "늘어난 효과 (바로앞)", k)], y + 0.18, BLUE, "o", True); point(ax, exp3.loc[(m, "늘어난 효과 (멀리)", k)], y - 0.18, ORANGE, "s", True)
-finish(fig, [(BLUE, "o", 1.5), (ORANGE, "s", 1.5)], ["acting object adjacent to the verb", "acting object separated from the verb"], "Added effect (bits)", "fig7_exp3.pdf", 0.91)
+finish(fig, [(BLUE, "o", 1.5), (ORANGE, "s", 1.5)], ["acting object adjacent to the verb", "acting object separated from the verb"], "Added effect (bits)", "fig7_exp3.pdf", 0.87)

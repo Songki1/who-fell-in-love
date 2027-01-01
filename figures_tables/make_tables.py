@@ -58,7 +58,7 @@ write("followup", "llccc", "Model & Other object & " + T, [[n, OTHER[s], *(inter
 three = {"사랑노래": ("love song", "노래: 사랑노래"), "그냥노래": ("plain song", "노래: 그냥노래"), "사람 심리": ("human-like actions", "행동: 사람 심리")}
 write("exp3", "llccc", "Model & Action & T4: two frames & T5: separated & Separated, before subtraction",
       [[n, label, interval(exp3.loc[m, added.format("평균"), k]), interval(exp3.loc[m, added.format("멀리"), k]), interval(exp3.loc[m, before_subtraction, raw])]
-       for m, n in MODELS.items() for k, (label, raw) in three.items()], 0)
+       for m, n in MODELS.items() for k, (label, raw) in three.items()], 0, sep="3.2pt")
 
 # Appendix A
 write("items", "rllll", "No. & Objects (posture) & Event & Emotion & Appearance", [[q.번호, f"{q.사물1} / {q.사물2} ({q.자세})", q.공통사건, q.심리, q.물리] for q in items.itertuples()], size="\\scriptsize")
@@ -86,3 +86,15 @@ for a in ("뜻밖", "밋밋", "조금"):
     for label, w, others in (("congruence effect", "일치 효과", OTHER), ("surprisal, other", "낮아진 surprisal: 다른 사물", ("그대로", "벽")), ("surprisal, actor", "낮아진 surprisal: 행동한 사물", ("그대로", "벽"))):
         rows += [[ACTIONS[a], label, OTHER[s], *(short(negative.loc[m, a, s, w]) for m in MODELS)] for s in others if ("gpt2", a, s, w) in negative.index]
 write("b7", "lllrrrrr", "Action & Value & Other object & " + M, rows, 1)
+
+# Tables B.8 and B.9, added after the first version of the manuscript
+new = pd.read_csv("../exploratory/story_and_phrases/results.csv").set_index(["모델", "값이름"])
+def value(m, k): return num(new.loc[(m, k), "값"])
+def with_interval(m, k): r = new.loc[(m, k)]; return f"{num(r['값'])} [{num(r['아래'])}, {num(r['위'])}]"
+write("b8", "llccc", "Song & Model & Story as a whole & Congruence effect & Difference",
+      [[label, n, with_interval(m, f"{s} 이야기 전체"), value(m, f"{s} 누가"), with_interval(m, f"{s} 전체-누가")]
+       for s, label in (("사랑노래", "love song"), ("그냥노래", "plain song")) for m, n in MODELS.items()], 0, sep="6pt")
+three_models = ("gpt2", "gpt2-medium", "pythia-410m")
+write("b9", "lccc", "Action & " + " & ".join(MODELS[m] for m in three_models),
+      [[ACTIONS[a], *(f"{new.loc[(m, a + ' 표현 surprisal'), '값']:.1f} ({value(m, a + ' 일치 효과')})" for m in three_models)] for a in ("말", "마음", "몸", "뜻밖", "밋밋")]
+      + [["\\midrule\ncorrelation", *(with_interval(m, "행동 안 상관 모든 행동") for m in three_models)]], sep="8pt")

@@ -25,6 +25,7 @@ STEPS = [
     ("exploratory/action_order", "2_recheck_and_holm.py", ["results_holm.csv"], None),
     ("exploratory/negative_effects", "1_analyze.py", ["results.csv"], None),
     ("exploratory/order_and_four_items", "1_analyze.py", ["results.csv"], None),
+    ("exploratory/story_and_phrases", "1_analyze.py", ["results.csv"], None),
     ("pilot", "round1_2_analyze.py", [], "round1_2_analyze_output.txt"),
     ("pilot", "round1_3_explore.py", [], "round1_3_explore_output.txt"),
     ("pilot", "round2_2_analyze.py", [], "round2_2_analyze_output.txt"),

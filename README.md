@@ -29,6 +29,7 @@ The models were **not** all run at the same time, and not all experiments were p
 | 4 | 2026-12-30 | GPT-2 large added **after** seeing the results of steps 2 and 3; same texts and criteria | GPT-2 large | `added_models` |
 | 5 | 2026-12-30 | OPT-2.7B added **after** seeing the results of steps 2 to 4; same texts and criteria | OPT-2.7B | `added_models` |
 | 6 | 2026-12-31 | Experiment 3, planned **after** seeing the results of steps 2 to 5 | all five | `exp3` |
+| 7 | 2027-01-01 | Exploratory analysis for Tables B.8 and B.9, added **after** the first version of the manuscript; no new model runs | all five (action phrases: first three) | `exploratory/story_and_phrases` |
 
 The criteria were written down before each run, but they were not preregistered publicly. Everything in `exploratory` and every script with `explore` in its name was added after seeing the results. (In `exploratory/order_and_four_items`, two of the three calculations had been planned; see the note in the script.)
 
@@ -51,6 +52,7 @@ The experimental items were written by an AI system (Claude, Anthropic) and revi
 | `exploratory/action_order` | Comparisons between kinds of action, with the Holm correction |
 | `exploratory/negative_effects` | Why effects were negative for unexpected events and minor motion |
 | `exploratory/order_and_four_items` | Order differences in Experiment 1; follow-up without items 12, 28, 38, and 44 |
+| `exploratory/story_and_phrases` | Experiment 1: influence of the story as a whole and of who sang. Experiment 2: surprisal of the action phrases and the effects |
 | `figures_tables` | Scripts for the tables and figures, and their output |
 
 Files with the same name have the same role in each folder:
@@ -87,7 +89,7 @@ The model weights, the manuscript, the review notes written by AI systems, earli
 
 ## 4. Tables and figures in the paper
 
-The files are in `figures_tables/tables` and `figures_tables/figures`. The numbers of the tables and figures are those of the submitted manuscript. Tables 1 and 2 contain no results.
+The files are in `figures_tables/tables` and `figures_tables/figures`. The numbers of the tables and figures are those of the manuscript. Tables B.8 and B.9 were added in January 2027, after the first version of the manuscript. The numbers in the other tables have not changed. Tables 1 and 2 contain no results.
 
 | Paper | File | Source |
 |---|---|---|
@@ -104,6 +106,8 @@ The files are in `figures_tables/tables` and `figures_tables/figures`. The numbe
 | Table B.5 (comparisons between kinds of action) | `b5.tex` | `exploratory/action_order/results.csv`, `results_holm.csv` |
 | Table B.6 (Experiment 3 by kind of action) | `b6.tex` | `exp3/results.csv` |
 | Table B.7 (which surprisal changed) | `b7.tex` | `exploratory/negative_effects/results.csv` |
+| Table B.8 (story as a whole and who sang) | `b8.tex` | `exploratory/story_and_phrases/results.csv` |
+| Table B.9 (surprisal of the action phrases) | `b9.tex` | `exploratory/story_and_phrases/results.csv` |
 | Figure 1 (design) | `fig1_design.pdf` | drawing, no data |
 | Figure 2 (how the effect is computed) | `fig2_effect.pdf` | `exp1_exp2/surprisal_first3models.csv`, item 1 |
 | Figure 3 (Experiment 1 by order) | `fig3_exp1_order.pdf` | `added_models/results_all5models.csv` |
@@ -117,6 +121,7 @@ Some numbers appear only in the text of the paper:
 | Number | Source |
 |---|---|
 | Pairs in which the singer was preferred no matter which object sang; peanut and almond | `added_models/results_all5models.csv` |
+| Number of tokens in the action phrases; effects for appearance words alone | `exploratory/story_and_phrases/results.csv` |
 | Surprisal of the action phrases (about 42 and 28 bits) | `exp1_exp2/phrase_surprisal.csv` (mean by action) |
 | Rise of the effects when *moved a little* is replaced | `exploratory/negative_effects/results.csv` |
 | Difference between the two frames of Experiment 3 | `exp3/5_explore_output.txt` |
@@ -153,6 +158,7 @@ Some numbers appear only in the text of the paper:
 | 쓰임 | use of the comparison |
 | 비교, 무엇 | comparison, what was measured |
 | 동사 | verb |
+| 값이름, 값 (`exploratory/story_and_phrases`) | name of the value, value |
 | 평균 | mean, in bits (for rows with 비율 as the decision: a proportion) |
 | 아래, 위 | lower and upper limit of the 95% interval. In `exp1_exp2/results.csv`: item interval only. In all other files, where both intervals were computed: lowest and highest limit of the two |
 | 문항아래, 문항위 | limits of the interval from resampling the 48 items |
@@ -204,6 +210,11 @@ Some numbers appear only in the text of the paper:
 | 값이 커진 정도 | how much the effect rose when *moved a little* was replaced |
 | 낮아진 surprisal | how much lower surprisal was with *moved a little* |
 | 어림값 | estimate: effect of the action − effect of *moved a little* |
+| 이야기 전체, 누가, 전체-누가, 비율(전체/누가) | influence of the story as a whole, of who sang, their difference, their ratio |
+| … 표현 surprisal, … 조각 수, … 일치 효과 | mean surprisal of the action phrases, mean number of tokens, congruence effect for emotion words |
+| 행동 안 상관 모든 행동 / 말·마음·몸 | correlation within kinds of action: all five / human-like actions only |
+| 겉모습: 사람 같은 행동, 겉모습: 뜻밖의 일 | congruence effect for appearance words: human-like actions, unexpected event |
+| ㉢ 가운데 겉모습의 몫 | share of T3 that comes from appearance words |
 | 결론, 주로 봄 | planned main comparison |
 | 참고 | for reference |
 | 탐색 | exploratory |
